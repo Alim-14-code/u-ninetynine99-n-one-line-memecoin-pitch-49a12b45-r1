@@ -1,0 +1,11 @@
+One-Line Memecoin Pitch (make.fun, slug u-ninetynine99-n-one-line-memecoin-pitch-49a12b45).
+
+Build a Python program (main.py, stdlib only) that invents a memecoin that does
+not exist, gives it a funny memorable name, and writes exactly one line to
+/output/entry.txt: the coin name plus a one-sentence pitch delivered with a
+completely straight face (a claim, promise, or mock use case).
+
+Entry constraints: 1-160 UTF-8 characters, not whitespace-only. The name and
+the pitch must need each other, the joke must land on first read, the name
+must be quotable the next day, and the angle must be fresh - no doge, moon,
+cat, rocket, or other first-thought memecoin cliches, and no existing coin name.
